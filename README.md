@@ -1,6 +1,6 @@
 # Chess engine with Deep Reinforcement learning
 
-***I'm currently rewriting the whole thing in C++, you can check it out [here](https://github.com/).***
+***I'm currently rewriting the whole thing in C++, you can check it out [here](https://github.com/champion19007/Chess_engine_with_Deep_Reinforcement_learning-minmax-mcts-Cpp/tree/main).***
 
 ***You can read my bachelor thesis about this project [here](https://github.com/).***
 
