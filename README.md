@@ -2,7 +2,7 @@
 
 ***I'm currently rewriting the whole thing in C++, you can check it out [here](https://github.com/champion19007/Chess_engine_with_Deep_Reinforcement_learning-minmax-mcts-Cpp/tree/main).***
 
-***You can read my bachelor thesis about this project [here](https://github.com/).***
+***You can read my bachelor thesis about this project [here](https://drive.google.com/drive/folders/1qcC4IBi-Q8mdup4igV9_1UOfo9Ig4X5I).***
 
 ## Installation and user manual
 
